@@ -1,0 +1,1 @@
+Before posting an issue, [please read the FAQ](FAQ). 
