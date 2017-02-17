@@ -1,4 +1,4 @@
-## My CNAME file is deleted on every publish?!  (specific to github pages only)
+## My CNAME file is deleted on every publish?! _(specific to github pages only)_
 
 That's by design, the command overrides everything.
 If it wouldn't do that, all the hashed bundles would stay, too!
@@ -13,7 +13,7 @@ angular-cli-ghpages [OPTIONS]
 ```
 
 
-## Why is the routing is not working correctly on hard reload! (specific to github pages only)
+## Why is the routing is not working correctly on hard reload! _(specific to github pages only)_
 
 That's because you are missing a 404 page.
 The old `github-pages:deploy` command created a `404.html` file in the `dist` folder.
