@@ -13,7 +13,7 @@ angular-cli-ghpages [OPTIONS]
 ```
 
 
-## Why is the routing is not working correctly on hard reload?! _(specific to github pages only)_
+## Why is the routing not working correctly on hard reload?! _(specific to github pages only)_
 
 That's because you are missing a 404 page.
 The old `github-pages:deploy` command created a `404.html` file in the `dist` folder.
