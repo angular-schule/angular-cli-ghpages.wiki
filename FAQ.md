@@ -1,7 +1,3 @@
-Welcome to the angular-cli-ghpages wiki!
-
-# FAQ
-
 ## My CNAME file is deleted on every publish?!  (specific to github pages only)
 
 That's by design, the command overrides everything.
