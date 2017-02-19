@@ -2,7 +2,7 @@
 
 Go to you repository settings, scroll down to the `GitHub Pages` section:
 
-
+![Screenshot](images/ghpages_url.png)
 
 
 ## My CNAME file is deleted on every publish?! _(specific to github pages only)_
