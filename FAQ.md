@@ -1,3 +1,10 @@
+## Where can I see my deployed url? _(specific to github pages only)_
+
+Go to you repository settings, scroll down to the `GitHub Pages` section:
+
+
+
+
 ## My CNAME file is deleted on every publish?! _(specific to github pages only)_
 
 That's by design, the command overrides everything.
