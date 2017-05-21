@@ -20,22 +20,6 @@ angular-cli-ghpages [OPTIONS]
 ```
 
 
-## Why is the routing not working correctly on hard reload?! _(specific to github pages only)_
-
-That's because you are missing a 404 page.
-The old `github-pages:deploy` command created a `404.html` file in the `dist` folder.
-This was required to fully support the router [`PathLocationStrategy`](https://angular.io/docs/ts/latest/api/common/index/PathLocationStrategy-class.html).
-Right now you have to copy `index.html` to `404.html` on your own.
-Please submit an [issue](https://github.com/angular-buch/angular-cli-ghpages/issues) if you really want this feature back.
-
-Example:
-```bash
-ng build
-cp dist/index.html dist/404.html
-angular-cli-ghpages [OPTIONS]
-```
-
-
 ## How can I contribute to angular-cli-ghpages?
 
 ```bash
