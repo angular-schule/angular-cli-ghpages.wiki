@@ -10,16 +10,9 @@ Go to you repository settings, scroll down to the `GitHub Pages` section:
 That's by design, the command overrides everything.
 If it wouldn't do that, all the hashed bundles would stay, too!
 
-You have to put a `CNAME` file into your `dist` folder.
+Please check the `--cname` option which adds the file for you.
 
-Example:
-```bash
-ng build
-echo "my-domain.com" > dist/CNAME
-angular-cli-ghpages [OPTIONS]
-```
-
-
+<!--
 ## How can I contribute to angular-cli-ghpages?
 
 ```bash
@@ -34,6 +27,7 @@ from the NPM repo, the just cloned `angular-cli-ghpages/` folder becomes the glo
 Now you can use `ngh` via the command line.
 Please read the official [npm-link documentation](https://www.npmjs.org/doc/cli/npm-link.html)
 and the [npm-link cheatsheet](http://browsenpm.org/help#linkinganynpmpackagelocally) for more information.
+-->
 
 ## How do I publish to a Root User or Organization Repository?
 
