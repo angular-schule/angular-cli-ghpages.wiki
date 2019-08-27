@@ -1,3 +1,9 @@
+# Conventions
+
+* Please use [Conventional Commits](https://www.conventionalcommits.org/)
+* Please respect the [`.editorconfig`](https://editorconfig.org/) file for setting end-of-line and indentation styles, use [EditorConfig for VS Code](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
+
+
 # FAQ
 
 Before posting an issue, [please read the FAQ](FAQ). 
