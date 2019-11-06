@@ -3,6 +3,13 @@
 * Please use [Conventional Commits](https://www.conventionalcommits.org/)
 * Please respect the [`.editorconfig`](https://editorconfig.org/) file for setting end-of-line and indentation styles, use [EditorConfig for VS Code](https://marketplace.visualstudio.com/items?itemName=EditorConfig.EditorConfig)
 
+# Environments
+
+We have seen `angular-cli-ghpages` running on various environments, like Travis CI, Circle Ci or Github Actions.
+Please share your knowledge by writing an article about how to set up the deployment.
+
+1. [GitHub Actions](https://github.com/angular-schule/angular-cli-ghpages/blob/master/docs/README_environment_github_actions.md) by [Dharmen Shah](https://github.com/angular-schule/angular-cli-ghpages/blob/master/docs/README_environment_github_actions.md)
+
 
 # FAQ
 
