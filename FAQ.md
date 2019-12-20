@@ -1,3 +1,9 @@
+## I'm just getting an unspecified error.
+
+If your message is always: `'Unspecified error (run without silent option for detail)'`,
+then please refer to the [`--no-silent`](https://github.com/angular-schule/angular-cli-ghpages#no-silent) option.
+
+
 ## Where can I see my deployed url? _(specific to github pages only)_
 
 Go to you repository settings, scroll down to the `GitHub Pages` section:
