@@ -45,17 +45,17 @@ Create a new branch for your source files, `source` for example, and only work f
 
 When you're ready to publish your website specify the `master` branch by using `--branch=master`.
 
-## I get the following error: `An unhandled exception occurred: Configuration 'production' is not set in the workspace.`
+## I get the following error: `An unhandled exception occurred: Configuration 'test' is not set in the workspace.`
 
 
 Starting with version 1 the option `--configuration` was renamed to `--build-target`.
 
 BEFORE:
 ```
-ng deploy --configuration=production
+ng deploy --configuration=test
 ```
 
 NOW:
 ```
-ng deploy --build-target=production
+ng deploy --build-target=test
 ```
