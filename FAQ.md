@@ -44,3 +44,18 @@ All this means is that you have to keep your published files in the `master` bra
 Create a new branch for your source files, `source` for example, and only work from within that branch.
 
 When you're ready to publish your website specify the `master` branch by using `--branch=master`.
+
+## I get the following error: `An unhandled exception occurred: Configuration 'production' is not set in the workspace.`
+
+
+Starting with version 1 the option `--configuration` was renamed to `--build-target`.
+
+BEFORE:
+```
+ng deploy --configuration=production
+```
+
+NOW:
+```
+ng deploy --build-target=production
+```
