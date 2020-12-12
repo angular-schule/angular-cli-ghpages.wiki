@@ -62,5 +62,5 @@ ng deploy --build-target=test
 
 ## Why is it prompting multiple times for my SSH password/passphrase?
 
-Don't worry, this is normal behavior on unix systems if you have a password on your ssh key. `angular-cli-ghpages` does multiple git operations, which can cause multiple SSH prompts. You can avoid these prompts by configuring an ssh agent.
+Don't worry, this is normal behavior on unix systems if you have a password on your SSH key. `angular-cli-ghpages` does multiple git operations, which can cause multiple SSH prompts. You can avoid these prompts by configuring a SSH agent.
 ```
